@@ -1,6 +1,6 @@
 Welcome to the exojax wiki!
 
-- [Abbreviation)](https://github.com/HajimeKawahara/exojax/wiki/Abbreviation)
+- [Abbreviation](https://github.com/HajimeKawahara/exojax/wiki/Abbreviation)
 
 ## known errors and how to solve them
 
