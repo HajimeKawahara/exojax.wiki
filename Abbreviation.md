@@ -1,6 +1,7 @@
 
 |  Abbreviation  |   |what it means|
 | ---- | ---- | ---- |
+|CIA|Collision Induced Absorption||
 |contdb|continuous opacity database||
 |DIT| Discrete Integral Transform | The method proposed by [van den Bekeroma and Pannier (2020)](https://www.sciencedirect.com/science/article/abs/pii/S0022407320310049)  |
 |ESLIN| Evenly Spaced in LINear space|wavenumber grid in linear space|
