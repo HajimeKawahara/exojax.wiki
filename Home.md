@@ -1,5 +1,12 @@
 Welcome to the exojax wiki!
 
+## Branches
+
+- main: stable branch
+- develop: default branch for developers. The recent document of the develop branch is [here](http://secondearths.sakura.ne.jp/exojax/develop/).
+
+## Some info
+
 - [Abbreviation](https://github.com/HajimeKawahara/exojax/wiki/Abbreviation)
 
 ## known errors and how to solve them
