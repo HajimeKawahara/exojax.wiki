@@ -5,3 +5,5 @@
 |ESLIN| Evenly Spaced in LINear space|wavenumber grid in linear space|
 |ESLOG| Evenly Spaced in LOG space|wavenumber grid in log space|
 |LPF|Line Profile Function|Direct computation of the Voigt profile |
+|moldb|molecular database||
+|contdb|continuous opacity database||
