@@ -7,5 +7,5 @@
 |ESLIN| Evenly Spaced in LINear space|wavenumber grid in linear space|
 |ESLOG| Evenly Spaced in LOG space|wavenumber grid in log space|
 |Hybrid||Hybrid model = LPF+DIT|
-|LPF|Line Profile Function|Direct computation of the Voigt profile |
+|LPF|Line Profile Function|Analytic computation of the Voigt profile using [Algorithm 916](https://arxiv.org/abs/1106.0151) and an asymptotic representation. See [exojax paper ](https://arxiv.org/abs/2105.14782). |
 |moldb|molecular database||
