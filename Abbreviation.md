@@ -1,9 +1,9 @@
 
 |  Abbreviation  |   |what it means|
 | ---- | ---- | ---- |
+|contdb|continuous opacity database||
 |DIT| Discrete Integral Transform | The method proposed by [van den Bekeroma and Pannier (2020)](https://www.sciencedirect.com/science/article/abs/pii/S0022407320310049)  |
 |ESLIN| Evenly Spaced in LINear space|wavenumber grid in linear space|
 |ESLOG| Evenly Spaced in LOG space|wavenumber grid in log space|
 |LPF|Line Profile Function|Direct computation of the Voigt profile |
 |moldb|molecular database||
-|contdb|continuous opacity database||
