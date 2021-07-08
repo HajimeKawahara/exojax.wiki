@@ -9,3 +9,5 @@
 |Hybrid||Hybrid model = LPF+DIT|
 |LPF|Line Profile Function|Analytic computation of the Voigt profile using [Algorithm 916](https://arxiv.org/abs/1106.0151) and an asymptotic representation. See [exojax paper ](https://arxiv.org/abs/2105.14782). |
 |moldb|molecular database||
+|NCF|Neighbouring Contribution Function||
+|INC|Integrate Neighbouring Contribution|INC for 3D is the lineshape distribution matrix in [van den Bekeroma and Pannier (2020)](https://www.sciencedirect.com/science/article/abs/pii/S0022407320310049)|
