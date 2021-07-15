@@ -12,3 +12,12 @@
 |moldb|molecular database||
 |NCF|Neighbouring Contribution Function||
 |INC|Integrate Neighbouring Contribution|INC for 3D is the lineshape distribution matrix in [van den Bekeroma and Pannier (2020)](https://www.sciencedirect.com/science/article/abs/pii/S0022407320310049)|
+
+
+|  Terms |what it means|related algorithm|
+| ---- | ---- | ---- |
+| R | spectral resolution | |
+|nu array| wavenumber matrix|LPF|
+|dLarray | |LPF|
+|normalized sigmaD|sigmaD normalized by (line center/R)|DIT|
+|normalized gammaL|gammaL normalized by (line center/R)|DIT|
