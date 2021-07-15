@@ -7,7 +7,7 @@ Welcome to the exojax wiki!
 
 ## Some info
 
-- [Abbreviation](https://github.com/HajimeKawahara/exojax/wiki/Abbreviation)
+- [Abbreviation and Terms](https://github.com/HajimeKawahara/exojax/wiki/Abbreviation-and-Terms)
 
 ## known errors and how to solve them
 
