@@ -18,7 +18,7 @@ This looks a download or save error. Remove your database and try again.
 FileNotFoundError: [Errno 2] No such file or directory: '.database/H2O/1H2-16O/BT2/1H2-16O__BT2__03750-05625.trans.bz2'
 ```
 
-This is a bit complicated. Some files in Exomol needs an exceptional treatment in exomolapi.py. Try the develop branch or we are welcome your PR that fixes the exception. Add line in exomolapi.py around these lines. The last one (1H2-16O__BT2) is a typical correction for this exception.
+This is a bit complicated. Some files in Exomol need an exceptional treatment in exomolapi.py. Try the develop branch or we are welcome your PR that fixes the exception. Add line in exomolapi.py around these lines. The last one (1H2-16O__BT2) is a typical correction for this exception.
 
 ```python  
         #SOME DEF FILES CONTAINS ERRORS. THESE ARE THE EXCEPTIONS  
