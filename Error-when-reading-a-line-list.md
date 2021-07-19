@@ -12,7 +12,7 @@ EOFError                                  Traceback (most recent call last)
 ```
 This looks a download or save error. Remove your database and try again. 
 
-# No the trans file found 
+# No trans file found 
 
 ```sh
 FileNotFoundError: [Errno 2] No such file or directory: '.database/H2O/1H2-16O/BT2/1H2-16O__BT2__03750-05625.trans.bz2'
