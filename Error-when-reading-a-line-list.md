@@ -10,9 +10,6 @@ EOFError                                  Traceback (most recent call last)
     125     except:
 
 ```
-
-## How to deal with
-
 This looks a download or save error. Remove your database and try again. 
 
 # No the trans file found 
