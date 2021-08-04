@@ -14,3 +14,5 @@ Welcome to the exojax wiki!
 - [Error when reading a linelist](https://github.com/HajimeKawahara/exojax/wiki/Error-when-reading-a-line-list)
 
 - [Error when reading a CIA file](https://github.com/HajimeKawahara/exojax/wiki/Error-when-reading-a-CIA-file)
+
+- [Error about vaex](https://github.com/HajimeKawahara/exojax/wiki/Error-about-vaex)
