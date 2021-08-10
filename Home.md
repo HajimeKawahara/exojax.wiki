@@ -16,3 +16,5 @@ Welcome to the exojax wiki!
 - [Error when reading a CIA file](https://github.com/HajimeKawahara/exojax/wiki/Error-when-reading-a-CIA-file)
 
 - [Error about vaex](https://github.com/HajimeKawahara/exojax/wiki/Error-about-vaex)
+
+- [Error about DNN](https://github.com/HajimeKawahara/exojax/wiki/Error-about-DNN)
