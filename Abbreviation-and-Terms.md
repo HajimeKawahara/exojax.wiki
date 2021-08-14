@@ -19,5 +19,5 @@
 | R | spectral resolution | |
 |nu array| wavenumber matrix|LPF|
 |dLarray | |LPF|
-|normalized sigmaD|sigmaD normalized by (line center/R)|DIT|
-|normalized gammaL|gammaL normalized by (line center/R)|DIT|
+|normalized sigmaD|sigmaD normalized by (line center/R)|MODIT|
+|normalized gammaL|gammaL normalized by (line center/R)|MODIT|
