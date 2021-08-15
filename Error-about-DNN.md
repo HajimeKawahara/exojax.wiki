@@ -4,6 +4,9 @@ RuntimeError: Unimplemented: DNN library is not found.
 
 cuDNN is not properly installed. Download cuDNN from NVIDIA website.
 
+`Exojax` uses cuDNN when using [`jnp.convolve`](https://jax.readthedocs.io/en/latest/_autosummary/jax.numpy.convolve.html). 
+
+
 ### Case 1
 
 Check the beggining of the error message. If you have
