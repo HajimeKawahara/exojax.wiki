@@ -17,4 +17,4 @@ Welcome to the exojax wiki!
 
 - [Error about vaex](https://github.com/HajimeKawahara/exojax/wiki/Error-about-vaex)
 
-- [Error about DNN](https://github.com/HajimeKawahara/exojax/wiki/Error-about-DNN)
+- [Error about cuDNN](https://github.com/HajimeKawahara/exojax/wiki/Error-about-DNN)
