@@ -21,4 +21,4 @@ Welcome to the exojax wiki!
 
 ## Code Snippets using (not using) exojax
 
-- [conversion to/from the petitRadtrans form]
+- [Conversion to/from the petitRadtrans form](https://github.com/HajimeKawahara/exojax/wiki/petitRadtrans)
