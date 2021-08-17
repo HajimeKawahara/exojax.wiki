@@ -19,6 +19,6 @@ Welcome to the exojax wiki!
 
 - [Error about cuDNN](https://github.com/HajimeKawahara/exojax/wiki/Error-about-DNN)
 
-## Code Snippets using (not using) exojax
+## Code snippets using (not using) exojax
 
 - [Conversion to/from the petitRadtrans form](https://github.com/HajimeKawahara/exojax/wiki/petitRadtrans)
