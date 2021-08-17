@@ -9,7 +9,7 @@ Welcome to the exojax wiki!
 
 - [Abbreviation and Terms](https://github.com/HajimeKawahara/exojax/wiki/Abbreviation-and-Terms)
 
-## known errors and how to solve them
+## Known errors and how to solve them
 
 - [Error when reading a linelist](https://github.com/HajimeKawahara/exojax/wiki/Error-when-reading-a-line-list)
 
