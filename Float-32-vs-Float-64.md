@@ -6,6 +6,7 @@ For instance, add
 from jax.config import config                                                  
 config.update("jax_enable_x64", True)
 ```
+But, when using F64, XLA is not available.
 
 See [here](https://jax.readthedocs.io/en/latest/notebooks/Common_Gotchas_in_JAX.html#double-64bit-precision) for more detail.
 
