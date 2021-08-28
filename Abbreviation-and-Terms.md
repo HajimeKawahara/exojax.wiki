@@ -17,7 +17,6 @@
 |  Terms |what it means|related algorithm|
 | ---- | ---- | ---- |
 | R | spectral resolution | |
-|nu array| wavenumber matrix|LPF|
-|dLarray | |DIT/MODIT|
+|numatrix| wavenumber matrix |LPF|
 |normalized sigmaD|sigmaD normalized by (line center/R)|MODIT|
 |normalized gammaL|gammaL normalized by (line center/R)|MODIT|
