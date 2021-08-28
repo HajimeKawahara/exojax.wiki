@@ -4,7 +4,7 @@
 |CIA|Collision Induced Absorption||
 |DIT| Discrete Integral Transform | The method proposed by [van den Bekerom and Pannier (2020)](https://www.sciencedirect.com/science/article/abs/pii/S0022407320310049)  |
 |MODIT|MOdified DIT|modified version of DIT for exojax (log and no Doppler grid)|
-|DGM|DIT Grid Matrix|Grid of broadening widths, used in DIT/MODIT|
+|DGM|DIT Grid Matrix|Grids of INC/LSD, used in DIT/MODIT|
 |ESLIN| Evenly Spaced in LINear space|wavenumber grid in linear space|
 |ESLOG| Evenly Spaced in LOG space|wavenumber grid in log space|
 |LPF|Line Profile Function|Analytic computation of the Voigt profile using [Algorithm 916](https://arxiv.org/abs/1106.0151) and an asymptotic representation. See [exojax paper ](https://arxiv.org/abs/2105.14782). |
