@@ -9,7 +9,7 @@
 |ESLOG| Evenly Spaced in LOG space|wavenumber grid in log space|
 |LPF|Line Profile Function|Analytic computation of the Voigt profile using [Algorithm 916](https://arxiv.org/abs/1106.0151) and an asymptotic representation. See [exojax paper ](https://arxiv.org/abs/2105.14782). |
 |LSD|Lineshape Density|see [van den Bekerom and Pannier (2020)](https://www.sciencedirect.com/science/article/abs/pii/S0022407320310049)|
-|INC|Integrate Neighbouring Contribution|INC for 3D is the lineshape distribution (LSD) matrix in [van den Bekerom and Pannier (2020)](https://www.sciencedirect.com/science/article/abs/pii/S0022407320310049)|
+|INC|Integrate Neighbouring Contribution|INC for 3D is the lineshape distribution (LSD) matrix in [van den Bekerom and Pannier (2020)](https://www.sciencedirect.com/science/article/abs/pii/S0022407320310049). MODIT uses a 2D version of INC (wavenumber x normalized gammaL).|
 
 
 |  Terms |what it means|related algorithm|
