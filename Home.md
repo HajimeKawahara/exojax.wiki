@@ -8,7 +8,7 @@ Welcome to the exojax wiki!
 ## Some info
 
 - [Abbreviation and Terms](https://github.com/HajimeKawahara/exojax/wiki/Abbreviation-and-Terms)
-- [On the inputs of LPF and MODIT]
+- [On the inputs of LPF and MODIT](https://github.com/HajimeKawahara/exojax/wiki/input_lpf_modit)
 - [exojax with double-precision](https://github.com/HajimeKawahara/exojax/wiki/Float-32-vs-Float-64)
 
 ## Known errors and how to solve them
