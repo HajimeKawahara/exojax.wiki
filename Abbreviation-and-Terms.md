@@ -17,6 +17,6 @@
 | R | spectral resolution | |
 |contdb|continuous opacity database||
 |moldb|molecular database||
-|numatrix| wavenumber matrix |LPF|
+|numatrix| wavenumber matrix |Direct LPF|
 |normalized sigmaD|sigmaD normalized by (line center/R)|MODIT|
 |normalized gammaL|gammaL normalized by (line center/R)|MODIT|
