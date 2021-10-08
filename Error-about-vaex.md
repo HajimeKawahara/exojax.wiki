@@ -22,3 +22,9 @@ Or see [here](https://github.com/vaexio/vaex/issues/464).
 TypeError: _map_array() got an unexpected keyword argument 'length'
 ```
 
+This solved the problem...
+
+```sh
+pip install -I vaex==4.5.0
+```
+
