@@ -1,4 +1,5 @@
-*Cannot uninstall other PyYAML
+## Error on PyYAML
+
 ```sh
 python setup.py install
 ```
