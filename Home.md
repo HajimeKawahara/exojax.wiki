@@ -17,7 +17,8 @@ Welcome to the exojax wiki!
 - [Error when reading a CIA file](https://github.com/HajimeKawahara/exojax/wiki/Error-when-reading-a-CIA-file)
 - [Error about vaex](https://github.com/HajimeKawahara/exojax/wiki/Error-about-vaex)
 - [Error about cuDNN](https://github.com/HajimeKawahara/exojax/wiki/Error-about-DNN)
-- [Error about PyYAML when python setup.py install]()
+- [Error about PyYAML when python setup.py install](https://github.com/HajimeKawahara/exojax/wiki/Error-about-yaml)
+
 ## Code snippets using (not using) exojax
 
 - [Conversion to/from the petitRadtrans form](https://github.com/HajimeKawahara/exojax/wiki/petitRadtrans)
