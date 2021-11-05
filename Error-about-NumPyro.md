@@ -1,4 +1,4 @@
-# cannot perform MCMC run with numpyro
+# cannot perform MCMC run with NumPyro
 The following error occurs when you try to perform MCMC run with NumPyro. This happens at least with the combination of JAX 0.2.16, jaxlib 0.1.68+cuda110, and NumPyro 0.6.0.
 
 ```
