@@ -18,6 +18,7 @@ Welcome to the exojax wiki!
 - [Error about vaex](https://github.com/HajimeKawahara/exojax/wiki/Error-about-vaex)
 - [Error about cuDNN](https://github.com/HajimeKawahara/exojax/wiki/Error-about-DNN)
 - [Error about PyYAML when python setup.py install](https://github.com/HajimeKawahara/exojax/wiki/Error-about-yaml)
+- [Error about NumPyro](https://github.com/HajimeKawahara/exojax/wiki/Error-about-NumPyro)
 
 ## Code snippets using (not using) exojax
 
