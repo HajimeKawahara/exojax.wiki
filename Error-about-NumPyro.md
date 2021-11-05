@@ -1,5 +1,5 @@
 # cannot perform MCMC run with numpyro
-The following error occurs when you try to perform MCMC run with numpyro. This happens at least with the combination of jax 0.2.16, jaxlib 0.1.68+cuda110, and numpyro 0.6.0.
+The following error occurs when you try to perform MCMC run with NumPyro. This happens at least with the combination of JAX 0.2.16, jaxlib 0.1.68+cuda110, and NumPyro 0.6.0.
 
 ```
 Traceback (most recent call last):
