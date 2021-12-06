@@ -35,3 +35,19 @@ This is a bit complicated. Some files in Exomol need an exceptional treatment in
             numtag=make_numtag(numinf,maxnu)
 
 ```
+# Compressed file ended before the end-of-stream marker was reached
+
+I've met this error when loading the ExoMol database for the first time.
+
+```sh
+  File "/home/kawahara/anaconda3/lib/python3.8/bz2.py", line 195, in read1
+    return self._buffer.read1(size)
+  File "/home/kawahara/anaconda3/lib/python3.8/_compression.py", line 68, in readinto
+    data = self.read(len(byte_view))
+  File "/home/kawahara/anaconda3/lib/python3.8/_compression.py", line 99, in read
+    raise EOFError("Compressed file ended before the "
+  EOFError: Compressed file ended before the end-of-stream marker was reached
+```
+
+This error may be because of the incomplete download. Remove .database/*.trans.bz2 etc and rerun the code.
+[link to the error report](https://github.com/HajimeKawahara/exojax/pull/187#issuecomment-986325881) 
