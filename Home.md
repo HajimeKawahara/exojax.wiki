@@ -20,6 +20,18 @@ Welcome to the exojax wiki!
 - [Error about PyYAML when python setup.py install](https://github.com/HajimeKawahara/exojax/wiki/Error-about-yaml)
 - [Error about NumPyro](https://github.com/HajimeKawahara/exojax/wiki/Error-about-NumPyro)
 
+## Warnings
+
+|  Warnings  |  refs  |
+| :----      | ---- |
+|Warning: some of the line centers are outside of the wavenumber grid.| [#190](https://github.com/HajimeKawahara/exojax/issues/190)  |
+|Warning!: hatnu is not np.float64 but ,... | [tutorial](http://secondearths.sakura.ne.jp/exojax/tutorials/opacity.html#important-note)  |
+|Warning!: hatnu is not np.float64 but ,... | [tutorial](http://secondearths.sakura.ne.jp/exojax/tutorials/opacity.html#important-note)  |
+|Warning: "extract" option is available only for .bz2 format. No "extract" applied | [#185](https://github.com/HajimeKawahara/exojax/pull/185) |
+|Warning: negative cross section detected #=|autospec uses ``np.abs(xsm)`` for the negative cross section|
+|Warning: Cannot load .broad. The default broadening parameters are used.|no .broad file found for ExoMol. See also [tutorial](http://secondearths.sakura.ne.jp/exojax/userguide/exomol.html#broadening-parameters)|
+|Warning: Define molecid by yourself.|No molecid found in HITRAN/HITEMP. In this case, probably you did not use the file like `05_hit12.par`. In the case of `05_hit12.par`, `05` is molecid.|
+
 ## Code snippets using (not using) exojax
 
 - [Conversion to/from the petitRadtrans form](https://github.com/HajimeKawahara/exojax/wiki/petitRadtrans)
