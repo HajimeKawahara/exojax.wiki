@@ -31,6 +31,7 @@ Welcome to the exojax wiki!
 |Warning: negative cross section detected #=|autospec uses ``np.abs(xsm)`` for the negative cross section|
 |Warning: Cannot load .broad. The default broadening parameters are used.|no .broad file found for ExoMol. See also [tutorial](http://secondearths.sakura.ne.jp/exojax/userguide/exomol.html#broadening-parameters)|
 |Warning: Define molecid by yourself.|No molecid found in HITRAN/HITEMP. In this case, probably you did not use the file like `05_hit12.par`. In the case of `05_hit12.par`, `05` is molecid.|
+|Warning: there exists negative or zero gamma. MODIT/DIT does not support this case.|[See #187](https://github.com/HajimeKawahara/exojax/pull/187#issuecomment-990615955)|
 
 ## Code snippets using (not using) exojax
 
