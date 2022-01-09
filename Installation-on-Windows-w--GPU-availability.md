@@ -1,0 +1,1 @@
+looks hard to install jaxlib. But see this [success example](https://github.com/HajimeKawahara/exojax/issues/198).
