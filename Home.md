@@ -15,6 +15,7 @@ Welcome to the exojax wiki!
 
 ### installation
 - [Error about PyYAML when python setup.py install](https://github.com/HajimeKawahara/exojax/wiki/Error-about-yaml)
+- [Installation on Windows w/ GPU availability](https://github.com/HajimeKawahara/exojax/wiki/Installation-on-Windows-w--GPU-availability)
 ### reading files
 - [Error when reading a linelist](https://github.com/HajimeKawahara/exojax/wiki/Error-when-reading-a-line-list)
 - [Error when reading a CIA file](https://github.com/HajimeKawahara/exojax/wiki/Error-when-reading-a-CIA-file)
