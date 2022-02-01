@@ -15,7 +15,7 @@ with open(filename, mode='wb') as f:
     pickle.dump(mcmc.last_state, f)
 ```
 
-Then, with the use of `mcmc._compile` before the run, you can restart the MCMC computation from the last state of the previous run as follows.
+Then, with the use of `mcmc._compile` before the run, you can restart the MCMC computation from the loaded state as follows.
 ```
 mcmc._compile(rng_key_, y1=nflux)
 
