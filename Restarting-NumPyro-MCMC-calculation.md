@@ -1,4 +1,4 @@
-If you want to restart NumPyro MCMC calculation from the last state of the previous run (to run the code on a server with a job scheduler or for any other reasons), you can do this by using ``mcmc._compile`` (see [here](https://github.com/pyro-ppl/numpyro/issues/1308)).
+If you want to restart NumPyro MCMC calculation from the last state of the previous run (to run the code on a server with a job scheduler or for any other reasons), you can do that by using ``mcmc._compile`` (see [here](https://github.com/pyro-ppl/numpyro/issues/1308)).
 
 First, you need to save the last state of the initial MCMC run by
 ```
