@@ -17,6 +17,11 @@ with open(filename, mode='wb') as f:
 
 Then, with the use of `mcmc._compile` before the run, you can restart the MCMC computation from the loaded state as follows.
 ```
+rng_key = random.PRNGKey(0)
+rng_key, rng_key_ = random.split(rng_key)
+num_warmup, num_samples = 100, 200
+kernel = NUTS(model_c,forward_mode_differentiation=True)
+mcmc = MCMC(kernel, num_warmup=num_warmup, num_samples=num_samples)
 mcmc._compile(rng_key_, y1=nflux)
 
 import pickle
