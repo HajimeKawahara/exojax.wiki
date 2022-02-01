@@ -1,7 +1,7 @@
 If you want to restart NumPyro MCMC calculation from the last state of the previous run (to run the code on a server with a job scheduler or for any other reason), you can do that by using ``mcmc._compile`` (see [here](https://github.com/pyro-ppl/numpyro/issues/1308)).
 
 First, you need to save the last state of the initial MCMC run by
-```
+```python
 rng_key = random.PRNGKey(0)
 rng_key, rng_key_ = random.split(rng_key)
 num_warmup, num_samples = 100, 200
@@ -18,7 +18,7 @@ with open("samples.pickle", mode='wb') as f:
 (You can refer to the entire example code [here](http://secondearths.sakura.ne.jp/exojax/tutorials/MODITrv.html).)
 
 Then, with the use of `mcmc._compile` before the run, you can restart the MCMC computation from the loaded state as follows.
-```
+```python
 rng_key = random.PRNGKey(0)
 rng_key, rng_key_ = random.split(rng_key)
 num_warmup, num_samples = 100, 200
