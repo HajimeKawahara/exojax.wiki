@@ -1,7 +1,7 @@
 If you want to restart NumPyro MCMC calculation to run the code on a server,
 
 You first need to save the previous state of the MCMC run by
-```
+```python
 mcmc = MCMC(kernel, num_warmup=num_warmup, num_samples=num_samples)
 mcmc.run(rng_key_, y1=nflux)
 
@@ -12,7 +12,7 @@ with open(filename, mode='wb') as f:
 ```
 
 Then, you can restart the MCMC computation from the last state of the previous run as follows.
-```
+```python
 mcmc._compile(rng_key)
 
 import pickle
