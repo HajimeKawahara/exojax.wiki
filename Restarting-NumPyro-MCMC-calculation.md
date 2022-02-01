@@ -14,7 +14,7 @@ filename = "last_state.pickle"
 with open(filename, mode='wb') as f:
     pickle.dump(mcmc.last_state, f)
 ```
-(You can refer to the example entire code [here](http://secondearths.sakura.ne.jp/exojax/tutorials/MODITrv.html).)
+(You can refer to the entire example code [here](http://secondearths.sakura.ne.jp/exojax/tutorials/MODITrv.html).)
 
 Then, with the use of `mcmc._compile` before the run, you can restart the MCMC computation from the loaded state as follows.
 ```
