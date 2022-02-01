@@ -5,7 +5,7 @@ First, you need to save the last state of the initial MCMC run by
 rng_key = random.PRNGKey(0)
 rng_key, rng_key_ = random.split(rng_key)
 num_warmup, num_samples = 100, 200
-kernel = NUTS(model_c,forward_mode_differentiation=True,max_tree_depth=7) #Here I set max_tree_depth because I did not have time to wait.
+kernel = NUTS(model_c,forward_mode_differentiation=True)
 mcmc = MCMC(kernel, num_warmup=num_warmup, num_samples=num_samples)
 mcmc.run(rng_key_, y1=nflux)
 
@@ -15,9 +15,9 @@ with open(filename, mode='wb') as f:
     pickle.dump(mcmc.last_state, f)
 ```
 
-Then, loading the last state of the previous line from the file you saved, you can restart the MCMC computation from the last state of the previous run as follows.
+Then, with the use of `mcmc._compile` before the run, you can restart the MCMC computation from the last state of the previous run as follows.
 ```
-mcmc._compile(rng_key)
+mcmc._compile(rng_key_, y1=nflux)
 
 import pickle
 filename = "last_state.pickle"
