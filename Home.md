@@ -25,6 +25,9 @@ Welcome to the exojax wiki!
 - [Error about cuDNN](https://github.com/HajimeKawahara/exojax/wiki/Error-about-DNN)
 - [Error about NumPyro](https://github.com/HajimeKawahara/exojax/wiki/Error-about-NumPyro)
 
+## Comparisons and Validations
+- [H minus opacity](https://github.com/HajimeKawahara/exojax/wiki/Comparison-of-H-minus-opacity)
+
 ## Warnings
 
 |  Warnings  |  refs  |
