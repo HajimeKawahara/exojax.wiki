@@ -12,6 +12,13 @@ Welcome to the exojax wiki!
 - [exojax with double-precision](https://github.com/HajimeKawahara/exojax/wiki/Float-32-vs-Float-64)
 - [Restarting NumPyro MCMC calculation](https://github.com/HajimeKawahara/exojax/wiki/Restarting-NumPyro-MCMC-calculation)
 
+## Comparisons and Validations
+- [H minus opacity](https://github.com/HajimeKawahara/exojax/wiki/Comparison-of-H-minus-opacity)
+
+
+## Code snippets using (not using) exojax
+- [Conversion to/from the petitRadtrans form](https://github.com/HajimeKawahara/exojax/wiki/petitRadtrans)
+
 ## Known errors and how to solve them
 
 ### installation
@@ -25,9 +32,6 @@ Welcome to the exojax wiki!
 - [Error about cuDNN](https://github.com/HajimeKawahara/exojax/wiki/Error-about-DNN)
 - [Error about NumPyro](https://github.com/HajimeKawahara/exojax/wiki/Error-about-NumPyro)
 
-## Comparisons and Validations
-- [H minus opacity](https://github.com/HajimeKawahara/exojax/wiki/Comparison-of-H-minus-opacity)
-
 ## Warnings
 
 |  Warnings  |  refs  |
@@ -40,7 +44,3 @@ Welcome to the exojax wiki!
 |Warning: Cannot load .broad. The default broadening parameters are used.|no .broad file found for ExoMol. See also [tutorial](http://secondearths.sakura.ne.jp/exojax/userguide/exomol.html#broadening-parameters)|
 |Warning: Define molecid by yourself.|No molecid found in HITRAN/HITEMP. In this case, probably you did not use the file like `05_hit12.par`. In the case of `05_hit12.par`, `05` is molecid.|
 |Warning: there exists negative or zero gamma. MODIT/DIT does not support this case.|[See #187](https://github.com/HajimeKawahara/exojax/pull/187#issuecomment-990615955)|
-
-## Code snippets using (not using) exojax
-
-- [Conversion to/from the petitRadtrans form](https://github.com/HajimeKawahara/exojax/wiki/petitRadtrans)
