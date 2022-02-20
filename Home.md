@@ -11,7 +11,7 @@ Welcome to the exojax wiki!
 - [On the inputs of LPF and MODIT](https://github.com/HajimeKawahara/exojax/wiki/input_lpf_modit)
 - [exojax with double-precision](https://github.com/HajimeKawahara/exojax/wiki/Float-32-vs-Float-64)
 - [Restarting NumPyro MCMC calculation](https://github.com/HajimeKawahara/exojax/wiki/Restarting-NumPyro-MCMC-calculation)
-- [installation or updating jaxlib](https://github.com/HajimeKawahara/exojax/wiki/installing-or-updating-jaxlib)
+
 
 ## Comparisons and Validations
 - [H minus opacity](https://github.com/HajimeKawahara/exojax/wiki/Comparison-of-H-minus-opacity)
@@ -23,8 +23,10 @@ Welcome to the exojax wiki!
 ## Known errors and how to solve them
 
 ### installation
+- [Installation or updating jaxlib](https://github.com/HajimeKawahara/exojax/wiki/installing-or-updating-jaxlib)
 - [Error about PyYAML when python setup.py install](https://github.com/HajimeKawahara/exojax/wiki/Error-about-yaml)
 - [Installation on Windows w/ GPU availability](https://github.com/HajimeKawahara/exojax/wiki/Installation-on-Windows-w--GPU-availability)
+
 ### reading files
 - [Error when reading a linelist](https://github.com/HajimeKawahara/exojax/wiki/Error-when-reading-a-line-list)
 - [Error when reading a CIA file](https://github.com/HajimeKawahara/exojax/wiki/Error-when-reading-a-CIA-file)
