@@ -11,6 +11,7 @@ Welcome to the exojax wiki!
 - [On the inputs of LPF and MODIT](https://github.com/HajimeKawahara/exojax/wiki/input_lpf_modit)
 - [exojax with double-precision](https://github.com/HajimeKawahara/exojax/wiki/Float-32-vs-Float-64)
 - [Restarting NumPyro MCMC calculation](https://github.com/HajimeKawahara/exojax/wiki/Restarting-NumPyro-MCMC-calculation)
+- [installation or updating jaxlib](https://github.com/HajimeKawahara/exojax/wiki/installing-or-updating-jaxlib)
 
 ## Comparisons and Validations
 - [H minus opacity](https://github.com/HajimeKawahara/exojax/wiki/Comparison-of-H-minus-opacity)
