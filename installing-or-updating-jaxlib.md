@@ -3,6 +3,9 @@
 See the original JAX page. 
 https://github.com/google/jax#installation
 
+from source, see https://jax.readthedocs.io/en/latest/developer.html#building-from-source
+
+
 # just a memo 
 ## jaxlib update
 
