@@ -23,7 +23,7 @@ Welcome to the exojax wiki!
 ## Known errors and how to solve them
 
 ### installation
-- [Installation or updating jaxlib](https://github.com/HajimeKawahara/exojax/wiki/installing-or-updating-jaxlib)
+- [Installation or updating JAX](https://github.com/HajimeKawahara/exojax/wiki/installing-or-updating-JAX)
 - [Error about PyYAML when python setup.py install](https://github.com/HajimeKawahara/exojax/wiki/Error-about-yaml)
 - [Installation on Windows w/ GPU availability](https://github.com/HajimeKawahara/exojax/wiki/Installation-on-Windows-w--GPU-availability)
 
