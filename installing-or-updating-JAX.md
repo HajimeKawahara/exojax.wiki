@@ -7,9 +7,10 @@ from source, see https://jax.readthedocs.io/en/latest/developer.html#building-fr
 
 
 # just a record
-## JAX update for Cuda 11.5/cudnn (Ubuntu 20.04/A100) author:Hajime Kawahara, Feb 21st (2022)
+## JAX update for Cuda 11.5/cudnn (Ubuntu 20.04/A100) 
+_author:Hajime Kawahara, Feb 21st (2022)_
 
-- Background: I wanted to use jax.experimental.sparse. Then, I needed to install the latest version of JAX. 
+- **Background:** I wanted to use jax.experimental.sparse. Then, I needed to install the latest version of JAX. 
 
 Some dependency about CUDA was broken, so I decided to use aptitude instead of apt. Cudnn can be downloaded from the NVIDIA website.
 
