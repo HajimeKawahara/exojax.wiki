@@ -6,27 +6,21 @@ https://github.com/google/jax#installation
 from source, see https://jax.readthedocs.io/en/latest/developer.html#building-from-source
 
 
-# just a memo 
-## jaxlib update
+# just a record
+## JAX update for Cuda 11.5/cudnn (Ubuntu 20.04/A100) author:Hajime Kawahara, Feb 21st (2022)
 
-I needed to update jaxlib because I want to use `jax.experimental.sparse` (Feb 20th,2022). This worked. 
+- Background: I wanted to use jax.experimental.sparse. Then, I needed to install the latest version of JAX. 
 
-```sh
-pip install --upgrade "jaxlib" -f https://storage.googleapis.com/jax-release/jax_releases.html
-```
-
-yielding
+Some dependency about CUDA was broken, so I decided to use aptitude instead of apt. Cudnn can be downloaded from the NVIDIA website.
 
 ```sh
-Installing collected packages: jaxlib
-  Attempting uninstall: jaxlib
-    Found existing installation: jaxlib 0.1.64+cuda112
-    Uninstalling jaxlib-0.1.64+cuda112:
-    Successfully uninstalled jaxlib-0.1.64+cuda112
-Successfully installed jaxlib-0.3.0
+sudo aptitude install cuda-11-5
+sudo dpkg -i cudnn-local-repo-ubuntu2004-8.3.1.22_1.0-1_amd64.deb
+pip uninstall jax
+pip install "jax[cuda11_cudnn82]" -f https://storage.googleapis.com/jax-releases/jax_releases.html
 ```
 
-Then,
+Then, a new module for sparse matrix worked.
 
 ```sh
 manbou ~/jax(main)>python
@@ -35,4 +29,3 @@ Python 3.8.5 (default, Sep  4 2020, 07:30:14)
 Type "help", "copyright", "credits" or "license" for more information.
 >>> from jax.experimental.sparse import coo
 ```
-It worked.
