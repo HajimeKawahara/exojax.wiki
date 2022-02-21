@@ -1,4 +1,4 @@
-# Installation of jaxlib
+# Installation of JAX/jaxlib on GPU
 
 See the original JAX page. 
 https://github.com/google/jax#installation
