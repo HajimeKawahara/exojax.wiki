@@ -6,7 +6,8 @@ https://github.com/google/jax#installation
 from source, see https://jax.readthedocs.io/en/latest/developer.html#building-from-source
 
 
-# just a record
+# Some notes
+
 ## JAX update for Cuda 11.5/cudnn (Ubuntu 20.04/A100) 
 _author:Hajime Kawahara, Feb 21st (2022)_
 
@@ -30,3 +31,5 @@ Python 3.8.5 (default, Sep  4 2020, 07:30:14)
 Type "help", "copyright", "credits" or "license" for more information.
 >>> from jax.experimental.sparse import coo
 ```
+
+All of the unit tests in [`develop`](https://github.com/HajimeKawahara/exojax/commit/35de822cc3cf13c0ee635f891f68c838228669ca) passed. 
