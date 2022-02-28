@@ -10,7 +10,9 @@ Welcome to the exojax wiki!
 - [Abbreviation and Terms](https://github.com/HajimeKawahara/exojax/wiki/Abbreviation-and-Terms)
 - [On the inputs of LPF and MODIT](https://github.com/HajimeKawahara/exojax/wiki/input_lpf_modit)
 - [exojax with double-precision](https://github.com/HajimeKawahara/exojax/wiki/Float-32-vs-Float-64)
+<!---
 - [Restarting NumPyro MCMC calculation](https://github.com/HajimeKawahara/exojax/wiki/Restarting-NumPyro-MCMC-calculation)
+-->
 
 
 ## Comparisons and Validations
