@@ -41,6 +41,7 @@ Welcome to the exojax wiki!
 
 |  Warnings  |  refs  |
 | :----      | ---- |
+|It seems that the hdf5 file for the transition file was created using the old version of exojax<1.1. Remove .database/CO/12C-16O/Li2015/12C-16O__Li2015.trans.hdf5 and try again.|[#223](https://github.com/HajimeKawahara/exojax/pull/223)|
 |Warning: some of the line centers are outside of the wavenumber grid.| [#190](https://github.com/HajimeKawahara/exojax/issues/190)  |
 |Warning!: hatnu is not np.float64 but ,... | [tutorial](http://secondearths.sakura.ne.jp/exojax/tutorials/opacity.html#important-note)  |
 |Warning!: hatnu is not np.float64 but ,... | [tutorial](http://secondearths.sakura.ne.jp/exojax/tutorials/opacity.html#important-note)  |
