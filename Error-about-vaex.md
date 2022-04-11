@@ -4,7 +4,10 @@
 Errors something like that
 ```sh
 ERROR:MainThread:vaex:issue loading plot
+...
+ModuleNotFoundError: No module named 'vaex.viz'
 ```
+even though vaex-viz is installed.
 
 Try to reinstall vaex.
 
@@ -12,7 +15,13 @@ Try to reinstall vaex.
 pip install -I vaex==4.4.0
 ```
 
-Or see [here](https://github.com/vaexio/vaex/issues/464).
+Or install vaex components (vaex-viz, vaex-astro, etc.) first and then run
+```sh
+pip install vaex
+```
+rather than installing vaex and required vaex components simultaneously.
+
+See [here](https://github.com/vaexio/vaex/issues/464).
 
 ## length??
 
