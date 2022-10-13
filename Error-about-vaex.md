@@ -1,4 +1,13 @@
+## from logging ... 
 
+```sh
+  File "/home/kawahara/anaconda3/lib/python3.8/logging/__init__.py", line 369, in getMessage
+    msg = msg % self.args
+TypeError: not enough arguments for format string
+```
+```
+conda update --prefix /home/kawahara/anaconda3 anaconda
+```
 
 ## Oct 13th 2022: TypeError: layout() got an unexpected keyword argument 'progress'
 ```sh
