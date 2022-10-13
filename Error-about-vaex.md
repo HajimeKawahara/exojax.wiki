@@ -1,3 +1,10 @@
+## TypeError: layout() got an unexpected keyword argument 'progress'
+```sh
+  File "/home/kawahara/anaconda3/lib/python3.8/site-packages/vaex/dataframe.py", line 6940, in export_hdf5
+    writer.layout(self, progress=progressbar_layout)
+TypeError: layout() got an unexpected keyword argument 'progress'
+
+```
 
 ## loading plot...
 
