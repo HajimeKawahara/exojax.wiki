@@ -4,6 +4,7 @@
 |CIA|Collision Induced Absorption||
 |DIT| Discrete Integral Transform | The method proposed by [van den Bekerom and Pannier (2020)](https://www.sciencedirect.com/science/article/abs/pii/S0022407320310049)  |
 |MODIT|MOdified DIT|modified version of DIT for exojax (log and no Doppler grid)|
+|PreMODIT|Precomputation of line density + MODIT|as is|
 |DGM|DIT Grid Matrix|Grids of INC/LSD, used in DIT/MODIT|
 |ESLIN| Evenly Spaced in LINear space|wavenumber grid in linear space|
 |ESLOG| Evenly Spaced in LOG space|wavenumber grid in log space|
@@ -16,7 +17,6 @@
 | ---- | ---- | ---- |
 | R | spectral resolution | |
 |contdb|continuous opacity database||
-|moldb|molecular database||
 |numatrix| wavenumber matrix |Direct LPF|
 |normalized sigmaD|sigmaD normalized by (line center/R)|MODIT|
 |normalized gammaL|gammaL normalized by (line center/R)|MODIT|
