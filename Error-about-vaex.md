@@ -1,3 +1,20 @@
+## cannot find vaex.hdf vaex.astro etc
+
+Remove them and reinstall vaex!
+
+```sh
+pip uninstall vaex.core
+pip uninstall vaex.astro
+pip uninstall vaex.hdf5
+pip uninstall vaex.ml
+pip uninstall vaex.viz
+pip uninstall vaex.jupyter
+pip uninstall vaex.server
+
+pip install vaex
+```
+
+
 ## from logging ... 
 
 ```sh
