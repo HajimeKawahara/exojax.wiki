@@ -4,6 +4,7 @@
 |CIA|Collision Induced Absorption||
 |DIT| Discrete Integral Transform | The method proposed by [van den Bekerom and Pannier (2020)](https://www.sciencedirect.com/science/article/abs/pii/S0022407320310049)  |
 |MODIT|MOdified DIT|modified version of DIT for exojax (log and no Doppler grid)|
+|Opart|Opa+Art| Layer-by-layer update of opacity and atmospheric radiative transfer|
 |PreMODIT|Precomputation of line density + MODIT|as is|
 |DGM|DIT Grid Matrix|Grids of INC/LSD, used in DIT/MODIT|
 |ESLIN| Evenly Spaced in LINear space|wavenumber grid in linear space|
