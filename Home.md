@@ -34,6 +34,7 @@ Welcome to the exojax wiki!
 - [Error when reading a linelist](https://github.com/HajimeKawahara/exojax/wiki/Error-when-reading-a-line-list)
 - [Error when reading a CIA file](https://github.com/HajimeKawahara/exojax/wiki/Error-when-reading-a-CIA-file)
 ### others
+- [Error about HITEMP reading]()
 - [Error about vaex](https://github.com/HajimeKawahara/exojax/wiki/Error-about-vaex)
 - [Error about cuDNN](https://github.com/HajimeKawahara/exojax/wiki/Error-about-DNN)
 - [Error about NumPyro](https://github.com/HajimeKawahara/exojax/wiki/Error-about-NumPyro)
