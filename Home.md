@@ -1,4 +1,4 @@
-Welcome to the exojax wiki!
+Welcome to ExoJAX!
 
 ## Documentation
 [Tutorials, Gallery, User's Guide, API](https://secondearths.sakura.ne.jp/exojax/)
