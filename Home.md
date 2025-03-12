@@ -1,5 +1,8 @@
 Welcome to the exojax wiki!
 
+## Documentation
+[Tutorials, Gallery, User's Guide, API](https://secondearths.sakura.ne.jp/exojax/)
+
 ## Branches
 
 - master: stable branch
