@@ -29,6 +29,7 @@ Welcome to ExoJAX!
 ## Known errors and how to solve them
 
 ### installation
+- [py3.9/conda for v2.0](https://github.com/HajimeKawahara/exojax/wiki/Installation-on-py3.9-conda-for-v2.0)
 - [Installation or updating JAX](https://github.com/HajimeKawahara/exojax/wiki/installing-or-updating-JAX)
 - [Error about PyYAML when python setup.py install](https://github.com/HajimeKawahara/exojax/wiki/Error-about-yaml)
 - [Installation on Windows w/ GPU availability](https://github.com/HajimeKawahara/exojax/wiki/Installation-on-Windows-w--GPU-availability)
