@@ -1,5 +1,7 @@
 Welcome to ExoJAX!
 
+[deepwiki](https://deepwiki.com/HajimeKawahara/exojax)
+
 ## Documentation
 [Tutorials, Gallery, User's Guide, API](https://secondearths.sakura.ne.jp/exojax/)
 
