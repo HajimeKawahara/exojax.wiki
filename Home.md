@@ -10,6 +10,19 @@ Welcome to ExoJAX!
 - master: stable branch
 - develop: default branch for developers. The recent document of the develop branch is [here](http://secondearths.sakura.ne.jp/exojax/develop/).
 
+## handout
+
+- [Inferring Exoplanets](https://github.com/HajimeKawahara/exoinference)
+
+## Publications that have used ExoJAX to date
+
+- [Kasagi et al. AJ in press](https://arxiv.org/abs/2508.01281) Unveiling the Atmosphere of HR 7672 B from the Near-Infrared High-Resolution Spectrum Using REACH/Subaru
+- [Kawashima et al. ApJ 988, 53 (2025)](https://arxiv.org/abs/2410.11561) Atmospheric retrieval of Subaru/IRD high-resolution spectrum of the archetype T-type brown dwarf Gl 229 B
+- [Hosokawa et al. ApJ 984, 92 (2025)](https://arxiv.org/abs/2503.22031) Measurement of Methane Line Broadening in Hot Hydrogen/Helium Atmospheres at lambda = 1.60–1.63 mu m for Substellar Object Spectroscopy
+- [Tada et al. AJ 169, 255 (2025)](https://arxiv.org/abs/2503.08988) Probing 2D Asymmetries of an Exoplanet Atmosphere from Chromatic Transit Variation
+- [Kawahara et al. ApJ 985, 263 (2025)](https://arxiv.org/abs/2410.06900) Differentiable Modeling of Planet and Substellar Atmosphere: High-Resolution Emission, Transmission, and Reflection Spectroscopy with ExoJAX2, Paper II 
+- [Kawahara et al. ApJS 258, 31 (2022)](https://arxiv.org/abs/2105.14782) Autodifferentiable Spectrum Model for High-Dispersion Characterization of Exoplanets and Brown Dwarfs, ExoJAX Paper I (CoP)
+
 ## Some info
 
 - [Abbreviation and Terms](https://github.com/HajimeKawahara/exojax/wiki/Abbreviation-and-Terms)
@@ -25,7 +38,7 @@ Welcome to ExoJAX!
 - [H minus opacity](https://github.com/HajimeKawahara/exojax/wiki/Comparison-of-H-minus-opacity)
 
 
-## Code snippets using (not using) exojax
+## Others
 - [Conversion to/from the petitRadtrans form](https://github.com/HajimeKawahara/exojax/wiki/petitRadtrans)
 
 ## Known errors and how to solve them
