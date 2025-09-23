@@ -1,6 +1,4 @@
-Welcome to ExoJAX!
-
-[deepwiki](https://deepwiki.com/HajimeKawahara/exojax)
+Welcome to ExoJAX! But ask anything to [deepwiki](https://deepwiki.com/HajimeKawahara/exojax), We regularly consult DeepWiki and use ExoJAX!
 
 ## Documentation
 [Tutorials, Gallery, User's Guide, API](https://secondearths.sakura.ne.jp/exojax/)
